@@ -1,0 +1,41 @@
+package management;
+
+public class Employee implements Comparable<Employee> {
+    private int id;
+    private String name;
+    private String department;
+    private double salary;
+
+    Employee(int id, String name, String department, double salary) {
+        this.id = id;
+        this.name = name;
+        this.department = department;
+        this.salary = salary;
+    }
+
+    public int getId() {
+        return id;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public String getDepartment() {
+        return department;
+    }
+
+    public double getSalary() {
+        return salary;
+    }
+
+    @Override
+    public String toString() {
+        return "Employee [age=" + id + ", name=" + name + ", department=" + department + ", salary=" + salary + "]";
+    }
+
+    public int compareTo(Employee that) {
+        return Integer.compare(this.id, that.id);
+    }
+
+}
